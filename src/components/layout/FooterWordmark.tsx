@@ -104,7 +104,7 @@ export default function FooterWordmark() {
         </span>
       </div>
       <div className="font-display mt-3 pl-[0.4em] text-[clamp(0.7rem,2.4vw,2rem)] font-medium uppercase tracking-[0.4em] text-muted">
-        Technologies
+        TechLabs
       </div>
     </div>
   );

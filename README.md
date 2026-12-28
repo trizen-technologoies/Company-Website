@@ -1,4 +1,4 @@
-# Trizen Technologies   Flagship Website
+# Trizen TechLabs   Flagship Website
 
 An Awwwards-grade, AI-first agency website. Dark cinematic design, premium
 typography, GSAP + Lenis motion, a live neural-network hero canvas, and an

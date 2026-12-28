@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   keywords: [
     "AI development", "AI agents", "AI automation", "chatbots", "web development",
     "mobile app development", "SaaS", "digital marketing", "SEO", "AR VR",
-    "enterprise software", "IT consulting", "Trizen Technologies",
+    "enterprise software", "IT consulting", "Trizen TechLabs",
   ],
   authors: [{ name: site.full }],
   openGraph: {

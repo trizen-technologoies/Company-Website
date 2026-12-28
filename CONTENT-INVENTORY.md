@@ -1,10 +1,10 @@
-# Trizen Technologies   Website Content
+# Trizen TechLabs   Website Content
 
 A complete inventory of all visible text rendered across the website.
 
-- **Site title (browser tab):** Trizen Technologies   AI-Driven Innovation
-- **Meta description:** Trizen Technologies - Empowering Business with AI-Driven Innovation. IT Services, AI Integration, Automation, Web & Android Apps, Digital Marketing & SEO, Testing.
-- **Logo text:** Trizen / Technologies
+- **Site title (browser tab):** Trizen TechLabs   AI-Driven Innovation
+- **Meta description:** Trizen TechLabs - Empowering Business with AI-Driven Innovation. IT Services, AI Integration, Automation, Web & Android Apps, Digital Marketing & SEO, Testing.
+- **Logo text:** Trizen / TechLabs
 
 ---
 
@@ -84,13 +84,13 @@ Links: **Home** · **About** · **Services** · **Products** · **Contact**
 
 ### Page Hero
 - **Eyebrow:** About Us
-- **Heading:** We Are Trizen Technologies
+- **Heading:** We Are Trizen TechLabs
 - **Subtext:** An AI-first technology company building intelligent solutions that transform the way businesses operate, communicate, and grow.
 
 ### Our Story
 - **Eyebrow:** Our Story
 - **Heading:** Building the Intelligent Future
-- **Paragraph 1:** Trizen Technologies was founded with a single vision   to make AI accessible and impactful for businesses of every size. We saw a world where companies were struggling to keep up with rapidly evolving technology, and we decided to bridge that gap.
+- **Paragraph 1:** Trizen TechLabs was founded with a single vision   to make AI accessible and impactful for businesses of every size. We saw a world where companies were struggling to keep up with rapidly evolving technology, and we decided to bridge that gap.
 - **Paragraph 2:** What started as a web and mobile development company quickly evolved into an AI-first technology partner. We realized that the most meaningful value we could add wasn't just building applications   it was making them *intelligent*.
 - **Paragraph 3:** Today, we integrate chatbots, automation systems, AR/VR experiences, and AI-powered outreach tools into businesses across industries   helping them work smarter, grow faster, and lead their markets.
 
@@ -318,7 +318,7 @@ Scale your LinkedIn presence with AI-powered connection requests, personalized m
 ### Send a Message
 - **Eyebrow:** Send a Message
 - **Heading:** Start a Conversation
-- **Subtext:** Whether you have a quick question or a detailed project brief   we're here to listen and respond. Tell us about your goals and we'll map out how Trizen Technologies can help.
+- **Subtext:** Whether you have a quick question or a detailed project brief   we're here to listen and respond. Tell us about your goals and we'll map out how Trizen TechLabs can help.
 - **Checklist:**
   - Free initial consultation
   - Response within 24 hours
@@ -376,5 +376,5 @@ Prefer email? Reach us directly at **trizen@trizentechnologies.com**
 - Location: Mohali, Punjab, India (opens Google Maps modal)
 
 **Bottom bar:**
-- © [current year] Trizen Technologies. All rights reserved.
+- © [current year] Trizen TechLabs. All rights reserved.
 - Built with AI-Driven Innovation

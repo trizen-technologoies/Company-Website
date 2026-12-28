@@ -5,7 +5,7 @@ import Contact from "@/components/sections/Contact";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Have a project in mind? Want to integrate AI into your business? Talk to the Trizen Technologies team   response within 24 hours.",
+    "Have a project in mind? Want to integrate AI into your business? Talk to the Trizen TechLabs team   response within 24 hours.",
 };
 
 export default function ContactPage() {

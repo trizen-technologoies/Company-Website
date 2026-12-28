@@ -6,14 +6,14 @@ export default function Logo({ className }: { className?: string }) {
   return (
     <Link
       href="/"
-      aria-label="Trizen Technologies home"
+      aria-label="Trizen TechLabs home"
       className={cn("group inline-flex items-center gap-2.5", className)}
     >
       <span className="relative grid h-9 w-9 shrink-0 place-items-center">
         <span className="absolute inset-0 rounded-full bg-accent/25 opacity-0 blur-md transition-opacity duration-500 group-hover:opacity-100" />
         <Image
           src="/logo-mark.png"
-          alt="Trizen Technologies"
+          alt="Trizen TechLabs"
           width={40}
           height={40}
           priority
@@ -25,7 +25,7 @@ export default function Logo({ className }: { className?: string }) {
           Trizen
         </span>
         <span className="mt-0.5 whitespace-nowrap text-[0.6rem] font-medium uppercase tracking-[0.28em] text-muted">
-          Technologies
+          TechLabs
         </span>
       </span>
     </Link>

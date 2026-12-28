@@ -6,9 +6,9 @@
 
 export const site = {
   name: "Trizen",
-  full: "Trizen Technologies",
+  full: "Trizen TechLabs",
   tagline: "AI-Driven Innovation",
-  domain: "trizentechnologies.com",
+  domain: "trizentechlabs.com",
   email: "trizen@trizentechnologies.com",
   location: "Paras Panorama, Sector 126, Mohali, Punjab, India",
   locationShort: "India",
@@ -16,7 +16,7 @@ export const site = {
   // opens this precise, verified location instead of Google's best guess.
   mapsUrl: "https://maps.app.goo.gl/guVvmHkQVoGE7MZx9",
   description:
-    "Trizen Technologies is an AI-first digital partner   we engineer intelligent web, mobile and enterprise systems, autonomous AI agents, and multi-channel outreach that transform how businesses operate and grow.",
+    "Trizen TechLabs is an AI-first digital partner   we engineer intelligent web, mobile and enterprise systems, autonomous AI agents, and multi-channel outreach that transform how businesses operate and grow.",
   social: {
     linkedin: "https://www.linkedin.com/company/trizentechnologies/",
     instagram: "https://www.instagram.com/trizen_technologies/",
@@ -549,10 +549,10 @@ export const whyUs = [
 /* ---- About ---- */
 export const about = {
   eyebrow: "About Us",
-  heading: "We are Trizen Technologies",
+  heading: "We are Trizen TechLabs",
   lead: "An AI-first technology company building intelligent solutions that transform how businesses operate, communicate and grow.",
   story: [
-    "Trizen Technologies was founded on a single vision   to make AI accessible and impactful for businesses of every size. We saw companies struggling to keep pace with rapidly evolving technology, and we set out to bridge that gap.",
+    "Trizen TechLabs was founded on a single vision   to make AI accessible and impactful for businesses of every size. We saw companies struggling to keep pace with rapidly evolving technology, and we set out to bridge that gap.",
     "What began as a web and mobile studio quickly evolved into an AI-first partner. We realized the most meaningful value we could add wasn't just building applications   it was making them intelligent.",
     "Today we integrate chatbots, automation, AR/VR and AI-powered outreach into businesses across industries   helping them work smarter, grow faster and lead their markets.",
   ],
@@ -770,7 +770,7 @@ export const homeAbout = {
   eyebrow: "Who we are",
   heading: ["We build software", "that thinks."],
   body: [
-    "Trizen Technologies is an AI-first studio. We started where most teams stop   asking not just what a product should do, but how it should reason. That question reshapes everything downstream: the architecture, the interface, the outcomes.",
+    "Trizen TechLabs is an AI-first studio. We started where most teams stop   asking not just what a product should do, but how it should reason. That question reshapes everything downstream: the architecture, the interface, the outcomes.",
     "From embedded assistants and retrieval pipelines to autonomous outreach agents, we ship intelligence as a first-class feature   engineered, measured and built to scale with your business.",
   ],
   image: "/home/7b42c6e6-e039-4f73-a86d-cf70cf73eef2.png",

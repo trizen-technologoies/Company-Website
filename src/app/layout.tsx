@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/content";
+import { WINTER } from "@/lib/winter";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import ScrollProgress from "@/components/providers/ScrollProgress";
 import Preloader from "@/components/sections/Preloader";
@@ -78,6 +79,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             __html: `(function(){try{var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var seen=sessionStorage.getItem('trizen-intro');var skip=new URLSearchParams(window.location.search).has('nointro');if(reduce||seen||skip){document.documentElement.classList.add('no-intro');}}catch(e){}})();`,
           }}
         />
+        {/* Picks the hat logo before first paint, so neither logo ever flashes,
+            and keeps the tab icon on the hat version as Next.js adds its links */}
+        {WINTER.enabled && (
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `(function(){if(Date.now()>=${Date.parse(WINTER.hatEndsAt)})return;document.documentElement.classList.add('hat-logo');var set=function(){document.querySelectorAll('link[rel="icon"]').forEach(function(l){if(l.getAttribute('href')!=='/icon-winter.png')l.setAttribute('href','/icon-winter.png');});};set();new MutationObserver(set).observe(document.head,{childList:true});})();`,
+            }}
+          />
+        )}
       </head>
       <body className="min-h-screen antialiased">
         <SmoothScroll>

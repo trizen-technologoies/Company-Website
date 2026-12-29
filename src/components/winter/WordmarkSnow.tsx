@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type RefObject } from "react";
-import { useSnow } from "@/lib/winter";
+import { useSnow } from "./useSnow";
 import { clamp, snowTexture } from "./snowTexture";
 
 const TICK = 120; // ms between repaints while snow is settling

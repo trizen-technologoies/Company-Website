@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useSnow } from "@/lib/winter";
+import { useSnow } from "./useSnow";
 import { clamp, rnd, snowTexture } from "./snowTexture";
 import { createSnowballs } from "./snowballs";
 

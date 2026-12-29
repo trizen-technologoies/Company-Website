@@ -820,3 +820,12 @@ html.no-intro .preloader {
 .snow-grabbing * {
   cursor: grabbing !important;
 }
+
+/* Winter logo: .hat-logo is set on <html> before first paint while in season */
+.logo-hat,
+.hat-logo .logo-plain {
+  display: none;
+}
+.hat-logo .logo-hat {
+  display: block;
+}

@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import WordmarkSnow from "@/components/winter/WordmarkSnow";
 
 /**
  * Oversized "Trizen" wordmark that fills gold left→right AS YOU SCROLL.
@@ -73,6 +74,7 @@ export default function FooterWordmark() {
 
   return (
     <div ref={ref} className="select-none text-center" aria-hidden="true">
+      <div className="relative inline-block">
       {/* Own compositor layer + paint containment isolates the scrub repaint */}
       <div
         className="relative inline-block"
@@ -102,6 +104,8 @@ export default function FooterWordmark() {
         >
           Trizen
         </span>
+      </div>
+      <WordmarkSnow word={gold} />
       </div>
       <div className="font-display mt-3 pl-[0.4em] text-[clamp(0.7rem,2.4vw,2rem)] font-medium uppercase tracking-[0.4em] text-muted">
         TechLabs

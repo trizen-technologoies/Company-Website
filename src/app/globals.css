@@ -805,3 +805,18 @@ html.no-intro .preloader {
   .sheen-text, .animate-breathe { animation: none !important; }
   .mv-panel { transition: none !important; }
 }
+
+/* Winter: room under the footer so the snow pile never hides its last line */
+.snowing footer {
+  padding-bottom: 3rem;
+}
+
+/* Hovering or holding the snow (see winter/snowballs.ts) */
+.snow-grab,
+.snow-grab * {
+  cursor: grab !important;
+}
+.snow-grabbing,
+.snow-grabbing * {
+  cursor: grabbing !important;
+}
